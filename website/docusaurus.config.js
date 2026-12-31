@@ -83,7 +83,7 @@ const config = {
         respectPrefersColorScheme: true,
       },
       navbar: {
-        title: 'My Site',
+        title: 'Sharifah Zaqreeztrina',
         logo: {
           alt: 'My Site Logo',
           src: 'img/logo.svg',
@@ -146,7 +146,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} Sharifah Zaqreeztrina. Built with Docusaurus.`,
       },
       prism: {
         theme: prismThemes.github,
